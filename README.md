@@ -128,10 +128,16 @@ chmod +x scripts/setup.sh
 
 Automatically installs (Fabric profile):
 
-* Sodium
-* Lithium
-* Starlight
-* FerriteCore
+lithium
+ferritecore
+modernfix
+krypton
+c2me
+vmp
+noisium
+alternate-current
+servercore
+packetfixer
 
 ---
 
