@@ -1,0 +1,16 @@
+{
+  "name": "performance",
+  "description": "Optimized for server performance",
+  "mods": [
+    {"slug": "lithium", "required": true},
+    {"slug": "ferritecore", "required": true},
+    {"slug": "modernfix", "required": true},
+    {"slug": "krypton", "required": true},
+    {"slug": "c2me-fabric", "required": false},
+    {"slug": "vmp-fabric", "required": true},
+    {"slug": "noisium", "required": false},
+    {"slug": "alternate-current", "required": true},
+    {"slug": "servercore", "required": true},
+    {"slug": "packet-fixer", "required": false}
+  ]
+}
